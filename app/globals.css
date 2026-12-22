@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --background: #080808;
+  --foreground: #f5f5f5;
+  --gold: #d4af37;
+  --gold-light: #f5d77a;
+  --panel: #111111;
+  --border: #292318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--gold);
+  color: #080808;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.gold-border {
+  border: 1px solid var(--gold);
+}
+
+.dashboard-panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.gold-button {
+  background: linear-gradient(135deg, #b88a20, #f5d77a);
+  color: #080808;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 700;
+}
+
+.gold-button:hover {
+  filter: brightness(1.1);
+}
+
+input, textarea {
+  background: #151515;
+  color: white;
+  border: 1px solid #393021;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+}
